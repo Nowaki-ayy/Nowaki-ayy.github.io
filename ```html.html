@@ -1,0 +1,194 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ALABYTE - Tecnología del Futuro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0a0a0a;
+            color: white;
+        }
+
+        header {
+            background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+            padding: 20px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            color: #00ffff;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li {
+            cursor: pointer;
+        }
+
+        nav ul li:hover {
+            color: #00ffff;
+        }
+
+        section {
+            padding: 100px 20px;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: url('https://images.unsplash.com/photo-technology') no-repeat center/cover;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background: #00ffff;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #111;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 10px #00ffff;
+        }
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h1>ALABYTE</h1>
+        <ul>
+            <li onclick="scrollToSection('inicio')">Inicio</li>
+            <li onclick="scrollToSection('servicios')">Servicios</li>
+            <li onclick="scrollToSection('productos')">Productos</li>
+            <li onclick="scrollToSection('contacto')">Contacto</li>
+        </ul>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <div>
+        <h2>Tecnología del Futuro</h2>
+        <p>Innovación en drones, gadgets y sistemas inteligentes</p>
+        <button class="btn" onclick="alert('Bienvenido a ALABYTE')">Explorar</button>
+    </div>
+</section>
+
+<section id="servicios">
+    <h2>Servicios</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Drones Inteligentes</h3>
+            <p>Desarrollo de drones personalizados para entregas.</p>
+        </div>
+        <div class="card">
+            <h3>Aplicaciones Web</h3>
+            <p>Creación de plataformas tecnológicas modernas.</p>
+        </div>
+        <div class="card">
+            <h3>Seguridad Tecnológica</h3>
+            <p>Protección contra ataques y robos.</p>
+        </div>
+    </div>
+</section>
+
+<section id="productos">
+    <h2>Productos</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Audífonos RGB</h3>
+            <p>Sonido envolvente con diseño gamer.</p>
+        </div>
+        <div class="card">
+            <h3>Mouse Pad de Vidrio</h3>
+            <p>Alta precisión y estilo premium.</p>
+        </div>
+        <div class="card">
+            <h3>Ventilador RGB</h3>
+            <p>Diseño moderno con enfriamiento avanzado.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <form onsubmit="enviarFormulario(event)">
+        <input type="text" placeholder="Nombre" required><br><br>
+        <input type="email" placeholder="Correo" required><br><br>
+        <textarea placeholder="Mensaje" required></textarea><br><br>
+        <button class="btn">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 ALABYTE - Todos los derechos reservados</p>
+</footer>
+
+<script>
+    function scrollToSection(id) {
+        document.getElementById(id).scrollIntoView({
+            behavior: 'smooth'
+        });
+    }
+
+    function enviarFormulario(e) {
+        e.preventDefault();
+        alert("Mensaje enviado correctamente 🚀");
+    }
+</script>
+
+</body>
+</html>
+```
